@@ -1,0 +1,13 @@
+name : Archit Kumar Singh
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+   demo:
+       runs-on: ubuntu-latest
+
+       steps:
+         - name: Greetings
+           run: echo "Hello From Alok"
